@@ -1,0 +1,9 @@
+
+Some stuff that I would like to add:
+
+- [ ] Generate DB at root
+- [ ] project.el integration.
+- [ ] Declare gxref local and global modes so that user doesn't have to
+      explicitly set xref-backend-functions.
+
+If you have an idea to some feature that you think could be useful, please tell me about it in the issues section of the project.
