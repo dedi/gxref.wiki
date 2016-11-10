@@ -3,3 +3,4 @@
 Some useful stuff:
 
  * [[https://github.com/dedi/gxref/wiki/Installing-and-setting-up-gxref][Installing and Setting up]]
+ * [[Wishlist]]https://github.com/dedi/gxref/wiki/missing-features
